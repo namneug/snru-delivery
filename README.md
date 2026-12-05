@@ -71,7 +71,7 @@ SNRU Delivery เป็นต้นแบบ (Prototype) แอปพลิเ�
 ### รันบนเครื่อง
 ```bash
 # Clone repository
-git clone https://github.com/namneung/snru-delivery.git
+git clone https://github.com/namneug/snru-delivery.git
 
 # เปิดไฟล์ index.html ในเบราว์เซอร์
 open index.html
