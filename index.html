@@ -363,8 +363,9 @@ if(subPage==="rider"){return(<div style={{padding:16}}>
 <div style={{textAlign:"center",marginBottom:20}}><div style={{fontSize:52,marginBottom:8}}>🏍️</div><div style={{fontSize:18,fontWeight:800,color:K.g}}>สมัครเป็น Rider</div><div style={{fontSize:13,color:K.ts}}>รายได้ดี เวลาอิสระ เริ่มงานได้เลย!</div></div>
 {riderApplied?(<div style={{textAlign:"center",padding:20}}>
 <div style={{width:72,height:72,borderRadius:36,background:K.gp,display:"flex",alignItems:"center",justifyContent:"center",fontSize:36,margin:"0 auto 16px"}}>✅</div>
-<div style={{fontSize:16,fontWeight:700,color:K.g,marginBottom:8}}>ส่งใบสมัครเรียบร้อย!</div>
-<div style={{fontSize:13,color:K.ts,lineHeight:1.6}}>ทีมงานจะตรวจสอบและติดต่อกลับ<br/>ภายใน 48 ชั่วโมง</div>
+<div style={{fontSize:16,fontWeight:700,color:K.g,marginBottom:8}}>สมัครสำเร็จ! เข้าสู่โหมด Rider ได้เลย</div>
+<div style={{fontSize:13,color:K.ts,lineHeight:1.6,marginBottom:16}}>คุณพร้อมรับงานส่งอาหาร/พัสดุแล้ว</div>
+<button onClick={()=>{setAppMode("rider");setSubPage(null);setTab("home");setView("main")}} style={{padding:"14px 36px",borderRadius:16,border:"none",background:"linear-gradient(135deg,"+K.g+","+K.gl+")",color:"#fff",fontSize:15,fontWeight:700,cursor:"pointer",boxShadow:"0 4px 16px rgba(45,139,78,0.3)"}}>🏍️ เข้าสู่โหมด Rider</button>
 </div>):(<div>
 <div style={{background:"#fff",borderRadius:18,padding:16,marginBottom:12}}>
 <div style={{fontSize:14,fontWeight:700,marginBottom:12}}>📋 คุณสมบัติ</div>
@@ -835,7 +836,7 @@ return(<div style={{padding:16}}>
 <div style={{fontSize:10,color:"#F57C00",lineHeight:1.5}}>⚠️ <b>คุณสมบัติผู้เข้าโหมด{showModePin==="merchant"?"ร้านค้า":"Rider"}:</b></div>
 {showModePin==="merchant"?
 <div style={{fontSize:9,color:"#E65100",marginTop:4,lineHeight:1.6}}>• เป็นร้านค้าที่ผ่านการตรวจสอบจากโครงการ<br/>• มีใบอนุญาตประกอบการที่ถูกต้อง<br/>• ผ่านการอบรมการใช้งานระบบ</div>:
-<div style={{fontSize:9,color:"#E65100",marginTop:4,lineHeight:1.6}}>• เป็นนักศึกษา/บุคลากร มรภ.สกลนคร<br/>• อายุ 18 ปีขึ้นไป มีใบขับขี่ถูกต้อง<br/>• ผ่านการสมัครและได้รับอนุมัติจากโครงการ</div>}
+<div style={{fontSize:9,color:"#E65100",marginTop:4,lineHeight:1.6}}>• เป็นนักศึกษา/บุคลากร มรภ.สกลนคร<br/>• อายุ 18 ปีขึ้นไป มีใบขับขี่ถูกต้อง<br/>• ผ่านการสมัครผ่านแอปพลิเคชัน</div>}
 </div>
 <button onClick={()=>{const correctPin=showModePin==="merchant"?"1234":"5678";if(modePin===correctPin){setAppMode(showModePin);setShowModePin(null);setTab("home");setView("main")}else{setModePinError(true)}}} style={{width:"100%",padding:14,borderRadius:16,border:"none",cursor:modePin?"pointer":"not-allowed",background:modePin?"linear-gradient(135deg,"+K.g+","+K.gl+")":"#EFF1F4",color:modePin?"#fff":"#8E95A2",fontSize:15,fontWeight:700,boxShadow:modePin?"0 4px 16px rgba(45,139,78,0.3)":"none"}}>🔓 เข้าสู่โหมด</button>
 <div style={{textAlign:"center",marginTop:10,fontSize:10,color:K.ts}}>ยังไม่ได้รับรหัส? <span style={{color:K.g,fontWeight:700}}>ติดต่อผู้ดูแลโครงการ</span></div>
